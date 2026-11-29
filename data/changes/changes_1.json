@@ -1075330,5 +1075330,21 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-11-29 21:17:07",
+    "type": "UPDATE",
+    "dokumentID": "2026/23027",
+    "tittel": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
   }
 ]
