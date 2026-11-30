@@ -1075346,5 +1075346,69 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-11-30 18:58:20",
+    "type": "UPDATE",
+    "dokumentID": "2026/31844",
+    "tittel": "Ny nasjonal hjorteviltstrategi",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-11-30 18:58:20",
+    "type": "UPDATE",
+    "dokumentID": "2026/23027",
+    "tittel": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 2
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-11-30 18:58:20",
+    "type": "UPDATE",
+    "dokumentID": "2026/31813",
+    "tittel": "61/4 Tilbakemelding angående mangler - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-11-30 18:58:20",
+    "type": "UPDATE",
+    "dokumentID": "2026/31880",
+    "tittel": "53/476 Uttalelse fra fylkeskommunen - enebolig - Svarthølsvegen 12C - Jens Kristian Rein",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]

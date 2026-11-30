@@ -37,8 +37,17 @@
     "avsender_mottaker": "Mottaker: Ur Utleie As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021070!UmSWrm/d-6965376f__8677__47ea__a757__23e14c179149-2020277814!pVmFut",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19 (pdf, 1,7MB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286638_1_A!d-2020277814!z6lN0N?pid=29"
+      },
+      {
+        "tekst": "Kontor og salgslokale (pdf, 11,2MB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286646_1_A!d-2020277814!2UilZ5?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1",
@@ -435,13 +444,8 @@
     "avsender_mottaker": "Avsender: Landbruksdirektoratet",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020019678!n6XZoV/d-6965376f__8677__47ea__a757__23e14c179149-2020286631!Iz2Bf3",
-    "filer": [
-      {
-        "tekst": "Ny nasjonal hjorteviltstrategi (pdf, 525KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307833_1_A!d-2020286631!ARHGkH?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "49/23 Tillatelse til tiltak - midlertidig arrangementstelt - Vågabakken 27",
@@ -567,13 +571,8 @@
     "avsender_mottaker": "Mottaker: Flere mottakere",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020020101!7k7TZI/d-6965376f__8677__47ea__a757__23e14c179149-2020286667!kEA215",
-    "filer": [
-      {
-        "tekst": "53/476 Uttalelse fra fylkeskommunen - enebolig - Svarthølsvegen 12C - Jens Kristian Rein (pdf, 817KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307910_1_A!d-2020286667!cYo6ER?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "58/17 Svar på spørsmål - søknad om sjøledning - minirenseanlegg - Kvalvågvegen 213",
@@ -2136,13 +2135,8 @@
     "avsender_mottaker": "Mottaker: Tron Gudmestad",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021051!x3hEx0/d-6965376f__8677__47ea__a757__23e14c179149-2020286600!ef7SVR",
-    "filer": [
-      {
-        "tekst": "61/4 Tilbakemelding angående mangler - Kvalvågvegen 891 (pdf, 95KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307775_1_A!d-2020286600!IYe8iD?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Dialog med Imdi ang. avslag søknad år 4",
