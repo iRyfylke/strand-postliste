@@ -1075410,5 +1075410,117 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/31807",
+    "tittel": "44/707 Tillatelse til tiltak - støttemur - Kvitemyrvegen 6",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/31844",
+    "tittel": "Ny nasjonal hjorteviltstrategi",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/11868",
+    "tittel": "7/32 Fakturagrunnlag - Gapahauk - Fiskåvegen 989",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/31856",
+    "tittel": "Melding om vedtak - 29/11 Dispensasjon - plattinger/telt - Tjøstheimsvegen 579 - Normisjon Region Rogaland Vaulali Leirsted",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 9,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2024/25450",
+    "tittel": "29/11 Dispensasjonsvedtak - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/31813",
+    "tittel": "61/4 Tilbakemelding angående mangler - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-01 03:39:31",
+    "type": "UPDATE",
+    "dokumentID": "2026/31880",
+    "tittel": "53/476 Uttalelse fra fylkeskommunen - enebolig - Svarthølsvegen 12C - Jens Kristian Rein",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
