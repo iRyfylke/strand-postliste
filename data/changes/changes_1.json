@@ -1075650,5 +1075650,133 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31862",
+    "tittel": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 2
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31807",
+    "tittel": "44/707 Tillatelse til tiltak - støttemur - Kvitemyrvegen 6",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31043",
+    "tittel": "68/18 Dokumentsjekk - ikke behov for mangelbrev",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31803",
+    "tittel": "44/707 Melding om vedtak - dispensasjon - støttemur - Kvitemyrvegen 6",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 10
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31730",
+    "tittel": "110/5/18 Rammetillatelse - byggtekniske installasjoner - Hamn 3",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31776",
+    "tittel": "Utslipp fra pukkverk og sandtak i Dalen",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31884",
+    "tittel": "107/7 Videre prosess og behandling av søknadene - avløpsanlegg - Kolabygdvegen 274 - Tejr Holding As",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 11:40:57",
+    "type": "UPDATE",
+    "dokumentID": "2026/31797",
+    "tittel": "9/56 Vedr. søknad om rammetillatelse - forstøtningsmur - Vervikvegen 4",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
