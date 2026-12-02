@@ -1075522,5 +1075522,133 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31862",
+    "tittel": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31803",
+    "tittel": "44/707 Melding om vedtak - dispensasjon - støttemur - Kvitemyrvegen 6",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 10,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/11868",
+    "tittel": "7/32 Fakturagrunnlag - Gapahauk - Fiskåvegen 989",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 2
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31856",
+    "tittel": "Melding om vedtak - 29/11 Dispensasjon - plattinger/telt - Tjøstheimsvegen 579 - Normisjon Region Rogaland Vaulali Leirsted",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 9
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2024/25450",
+    "tittel": "29/11 Dispensasjonsvedtak - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31796",
+    "tittel": "Svar - søknad om legge- og liggetillatelse v/ Førlandsvegen",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31884",
+    "tittel": "107/7 Videre prosess og behandling av søknadene - avløpsanlegg - Kolabygdvegen 274 - Tejr Holding As",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-02 01:56:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31797",
+    "tittel": "9/56 Vedr. søknad om rammetillatelse - forstøtningsmur - Vervikvegen 4",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
