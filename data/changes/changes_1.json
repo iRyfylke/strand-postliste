@@ -1075890,5 +1075890,69 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-04 21:29:33",
+    "type": "UPDATE",
+    "dokumentID": "2026/31814",
+    "tittel": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 11,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-04 21:29:33",
+    "type": "UPDATE",
+    "dokumentID": "2026/31774",
+    "tittel": "Båtvrak ved Østerhusvatnet",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-04 21:29:33",
+    "type": "UPDATE",
+    "dokumentID": "2026/31772",
+    "tittel": "49/652/0/3 Forurensning - Sak avsluttes",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 4,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-04 21:29:33",
+    "type": "UPDATE",
+    "dokumentID": "2026/30869",
+    "tittel": "106/5 Oppfølging av byggesak - rehabilitering av skorstein - Kolabygdvegen 393",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 3
+      }
+    }
   }
 ]
