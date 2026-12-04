@@ -1075874,5 +1075874,21 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-04 14:41:28",
+    "type": "UPDATE",
+    "dokumentID": "2026/30869",
+    "tittel": "106/5 Oppfølging av byggesak - rehabilitering av skorstein - Kolabygdvegen 393",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
   }
 ]
