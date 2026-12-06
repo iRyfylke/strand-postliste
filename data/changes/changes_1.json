@@ -1076002,5 +1076002,21 @@
         "ny": 4
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-06 21:12:41",
+    "type": "UPDATE",
+    "dokumentID": "2026/31826",
+    "tittel": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
