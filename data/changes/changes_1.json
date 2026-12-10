@@ -1076162,5 +1076162,133 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31837",
+    "tittel": "36/17 Protokoll og dokumentasjon klarlegging av grenser",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 8,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/30869",
+    "tittel": "106/5 Oppfølging av byggesak - rehabilitering av skorstein - Kolabygdvegen 393",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31884",
+    "tittel": "107/7 Videre prosess og behandling av søknadene - avløpsanlegg - Kolabygdvegen 274 - Tejr Holding As",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31873",
+    "tittel": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 5,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31869",
+    "tittel": "68/18 Ferdigattest - svømmebasseng og terasse - Sørskårvegen 474 - Jone Voster",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31853",
+    "tittel": "111/3 Supplerende redegjørelse - reetablering av Hengjane kai - Lysefjorden Utvikling As",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 7,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31892",
+    "tittel": "48/343 Purring på søknad om ferdigattest - garasje - Kvartsvegen 4",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-10 04:03:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/29558",
+    "tittel": "Dokumentsjekk - ikke behov for mangelbrev",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
