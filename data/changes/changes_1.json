@@ -1076482,5 +1076482,37 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-13 21:18:49",
+    "type": "UPDATE",
+    "dokumentID": "2026/31894",
+    "tittel": "58/17 Svar på spørsmål - søknad om sjøledning - minirenseanlegg - Kvalvågvegen 213",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-13 21:18:49",
+    "type": "UPDATE",
+    "dokumentID": "2026/31799",
+    "tittel": "49/187 Ferdigattest - Garasje - Åvegen 10 - Eivind Fosså",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
   }
 ]
