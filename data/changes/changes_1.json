@@ -1076514,5 +1076514,133 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31894",
+    "tittel": "58/17 Svar på spørsmål - søknad om sjøledning - minirenseanlegg - Kvalvågvegen 213",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31893",
+    "tittel": "53/86 Ferdigattest - fasadeendring - Jøssangvegen 156A",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31808",
+    "tittel": "31/1/330 Godkjenning av ferdigmelding for tiltak på eksisterende sanitæranlegg - Ospevegen 1",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31888",
+    "tittel": "57/6 Forlengelse av frist - minirenseanlegg - Kvalvågvegen 98 - Roy Jørgensen",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31799",
+    "tittel": "49/187 Ferdigattest - Garasje - Åvegen 10 - Eivind Fosså",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 3
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/23027",
+    "tittel": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31873",
+    "tittel": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 5,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-14 04:15:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31863",
+    "tittel": "49/724 Tilbakemelding om mangler - terrenginngrep - Grøtnes",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
