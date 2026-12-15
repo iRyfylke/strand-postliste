@@ -37,8 +37,17 @@
     "avsender_mottaker": "Mottaker: Ur Utleie As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021070!UmSWrm/d-6965376f__8677__47ea__a757__23e14c179149-2020277814!pVmFut",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19 (pdf, 1,7MB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286638_1_A!d-2020277814!z6lN0N?pid=29"
+      },
+      {
+        "tekst": "Kontor og salgslokale (pdf, 11,2MB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286646_1_A!d-2020277814!2UilZ5?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1",
@@ -320,8 +329,13 @@
     "avsender_mottaker": "Mottaker: Langvik Maskin As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020020276!mCS3Ix/d-6965376f__8677__47ea__a757__23e14c179149-2020286595!sGmzla",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "31/1/330 Godkjenning av ferdigmelding for tiltak på eksisterende sanitæranlegg - Ospevegen 1 (pdf, 157KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307768_1_A!d-2020286595!fzrB6f?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Utkast til referat fra møtet 17.09.2026",
@@ -1036,45 +1050,8 @@
     "avsender_mottaker": "Mottaker: Flere mottakere",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020009918!5Nwgm4/d-6965376f__8677__47ea__a757__23e14c179149-2020286643!eHFhaz",
-    "filer": [
-      {
-        "tekst": "Melding om vedtak - 29/11 Dispensasjon - plattinger/telt - Tjøstheimsvegen 579 - Normisjon Region Rogaland Vaulali Leirsted (pdf, 118KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307856_1_A!d-2020286643!vDPeEN?pid=29"
-      },
-      {
-        "tekst": "29/11 Dispensasjonsvedtak - etablering av plattinger/telt - Tjøstheimsvegen 579 (pdf, 1MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1096686_1_A!d-2020286643!MR3N3k?pid=29"
-      },
-      {
-        "tekst": "D Situasjonsplan (pdf, 623KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1067092_1_A!d-2020286643!LO7hf8?pid=29"
-      },
-      {
-        "tekst": "E Tegning - terrengsnitt A til D (pdf, 889KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1067093_1_A!d-2020286643!o46iOM?pid=29"
-      },
-      {
-        "tekst": "Plattinger på Vaulali leirsted (pdf, 29KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-990723_1_A!d-2020286643!urainY?pid=29"
-      },
-      {
-        "tekst": "29/11 Søknad om dispensasjon - etablering av plattinger/telt - Tjøstheimsvegen 579 - Normisjon Region Rogaland Vaulali Leirsted (pdf, 873KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1027885_1_A!d-2020286643!szEUed?pid=29"
-      },
-      {
-        "tekst": "Q Bilder (pdf, 176KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1027888_1_A!d-2020286643!hPR8ZU?pid=29"
-      },
-      {
-        "tekst": "29/11 Uttalelse - dispensasjon - Tjøstheimsvegen 579 - etablering plattinger/telt (pdf, 84KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1096251_1_A!d-2020286643!yfdyWk?pid=29"
-      },
-      {
-        "tekst": "29/11 Østerhusvannet - vurdering av søknad om tillatelse til fysiske tiltak i vassdrag (pdf, 104KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1140942_1_A!d-2020286643!m3JNlT?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Oppfølgingsspørsmål - midlertidige bygninger",
@@ -1330,8 +1307,13 @@
     "avsender_mottaker": "Mottaker: Rambøll Norge AS",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020003326!RMpMmk/d-6965376f__8677__47ea__a757__23e14c179149-2020286650!AQH8l4",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "49/724 Tilbakemelding om mangler - terrenginngrep - Grøtnes (pdf, 115KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307882_1_A!d-2020286650!mh9xR3?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Avslag - ekstratilskudd år 5",
@@ -1498,53 +1480,8 @@
     "avsender_mottaker": "Mottaker: Flere mottakere",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021051!x3hEx0/d-6965376f__8677__47ea__a757__23e14c179149-2020286601!x5iAzo",
-    "filer": [
-      {
-        "tekst": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891 (pdf, 1,5MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307778_1_A!d-2020286601!a9Px19?pid=29"
-      },
-      {
-        "tekst": "61/4 Søknad om dispensasjon - oppbygging naust - Kvalvågvegen 891 - Tron Gudmestad (pdf, 116KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284622_1_A!d-2020286601!26VIOD?pid=29"
-      },
-      {
-        "tekst": "D Situasjonsplan (pdf, 519KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284625_1_A!d-2020286601!b9lDtx?pid=29"
-      },
-      {
-        "tekst": "F Områdeanalyse (pdf, 3,7MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284626_1_A!d-2020286601!eW653N?pid=29"
-      },
-      {
-        "tekst": "F Områdeanalyse (pdf, 3,7MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284627_1_A!d-2020286601!gEJ6OE?pid=29"
-      },
-      {
-        "tekst": "E Tegninger - hovedplan (pdf, 515KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284628_1_A!d-2020286601!etzvjj?pid=29"
-      },
-      {
-        "tekst": "E Tegninger - loftsplan (pdf, 448KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284629_1_A!d-2020286601!pyO2JW?pid=29"
-      },
-      {
-        "tekst": "E Tegninger - snitt (pdf, 481KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284630_1_A!d-2020286601!VGx0IJ?pid=29"
-      },
-      {
-        "tekst": "E Tegninger - eksisterende fasader (pdf, 407KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284631_1_A!d-2020286601!oKFlZd?pid=29"
-      },
-      {
-        "tekst": "E Tegninger - fasader (pdf, 807KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284632_1_A!d-2020286601!HjTqG5?pid=29"
-      },
-      {
-        "tekst": "Q Utnyttelse av eiendommen (pdf, 202KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1284637_1_A!d-2020286601!WgDUic?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Korrespondanse - tverrprofiler - Supplering av dispsøknad Austlivegen 20",
@@ -1661,8 +1598,13 @@
     "avsender_mottaker": "Mottaker: Komplett Bygg Strand AS",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020000689!QodBBH/d-6965376f__8677__47ea__a757__23e14c179149-2020286680!0fGaWJ",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "53/86 Ferdigattest - fasadeendring - Jøssangvegen 156A (pdf, 99KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307938_1_A!d-2020286680!Phpi3G?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Svar - søknad om legge- og liggetillatelse v/ Førlandsvegen",
@@ -1883,8 +1825,29 @@
     "avsender_mottaker": "Mottaker: Egil Tjensvold",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020005671!CnxLT1/d-6965376f__8677__47ea__a757__23e14c179149-2020286660!VPaRCh",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold (pdf, 101KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307900_1_A!d-2020286660!f77MNa?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - plan 28m2 (pdf, 271KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307912_1_A!d-2020286660!pmlqcS?pid=29"
+      },
+      {
+        "tekst": "49/725 Revidert situasjonskart (pdf, 640KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307913_1_A!d-2020286660!j9PLZO?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - fasader 28m2 (pdf, 475KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307915_1_A!d-2020286660!MZa4Gg?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - snitt 28m2 (pdf, 278KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307916_1_A!d-2020286660!lUvqbh?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Svar på henvendelse - spørsmål til byggesaksavdelingen",
@@ -2129,8 +2092,13 @@
     "avsender_mottaker": "Mottaker: Sandnes Maskin As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020006041!irSmrx/d-6965376f__8677__47ea__a757__23e14c179149-2020286675!mEpIZk",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "57/6 Forlengelse av frist - minirenseanlegg - Kvalvågvegen 98 - Roy Jørgensen (pdf, 75KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307925_1_A!d-2020286675!l4GVfg?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Utslipp fra pukkverk og sandtak i Dalen",
