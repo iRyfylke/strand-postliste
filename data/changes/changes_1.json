@@ -1076898,5 +1076898,37 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-16 21:37:11",
+    "type": "UPDATE",
+    "dokumentID": "2026/31814",
+    "tittel": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 11,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-16 21:37:11",
+    "type": "UPDATE",
+    "dokumentID": "2026/31835",
+    "tittel": "Tilleggsinnkalling - Kommunestyret - 30.09.2026",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
