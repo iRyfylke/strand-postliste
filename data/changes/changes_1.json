@@ -1076930,5 +1076930,53 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-17 12:51:26",
+    "type": "UPDATE",
+    "dokumentID": "2026/31814",
+    "tittel": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 11
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-17 12:51:26",
+    "type": "UPDATE",
+    "dokumentID": "2026/31835",
+    "tittel": "Tilleggsinnkalling - Kommunestyret - 30.09.2026",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-17 12:51:26",
+    "type": "UPDATE",
+    "dokumentID": "2026/31892",
+    "tittel": "48/343 Purring på søknad om ferdigattest - garasje - Kvartsvegen 4",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
   }
 ]
