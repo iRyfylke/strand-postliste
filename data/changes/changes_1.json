@@ -1077058,5 +1077058,117 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31814",
+    "tittel": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 11
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31773",
+    "tittel": "Båtvrak ved Østerhusvatnet",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 3
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/11868",
+    "tittel": "7/32 Fakturagrunnlag - Gapahauk - Fiskåvegen 989",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31730",
+    "tittel": "110/5/18 Rammetillatelse - byggtekniske installasjoner - Hamn 3",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31810",
+    "tittel": "110/3/26 Søknad om ferdigattest - vinterstue - Hamn 143",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31873",
+    "tittel": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 5,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 18:07:14",
+    "type": "UPDATE",
+    "dokumentID": "2026/31881",
+    "tittel": "13/60 Status sak - fritidsbolig - Alsvikklubben - Halvard Mikal Aase",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
