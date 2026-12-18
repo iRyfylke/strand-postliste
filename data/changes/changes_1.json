@@ -1076994,5 +1076994,69 @@
         "ny": 2
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-18 12:29:23",
+    "type": "UPDATE",
+    "dokumentID": "2026/31814",
+    "tittel": "61/4 Oversender søknad til uttalelse - naust - Kvalvågvegen 891",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 11,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 12:29:23",
+    "type": "UPDATE",
+    "dokumentID": "2026/31773",
+    "tittel": "Båtvrak ved Østerhusvatnet",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 3,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 12:29:23",
+    "type": "UPDATE",
+    "dokumentID": "2026/31730",
+    "tittel": "110/5/18 Rammetillatelse - byggtekniske installasjoner - Hamn 3",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-18 12:29:23",
+    "type": "UPDATE",
+    "dokumentID": "2026/31881",
+    "tittel": "13/60 Status sak - fritidsbolig - Alsvikklubben - Halvard Mikal Aase",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
