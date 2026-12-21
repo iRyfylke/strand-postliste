@@ -20,8 +20,13 @@
     "avsender_mottaker": "",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021675!FZpt41/d-6965376f__8677__47ea__a757__23e14c179149-2020286622!ymEJu8",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "Tilleggsinnkalling - Kommunestyret - 30.09.2026 (pdf, 85KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307807_1_A!d-2020286622!Sz6IjP?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19",
@@ -32,17 +37,8 @@
     "avsender_mottaker": "Mottaker: Ur Utleie As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020021070!UmSWrm/d-6965376f__8677__47ea__a757__23e14c179149-2020277814!pVmFut",
-    "filer": [
-      {
-        "tekst": "44/445 Varsel om tilsyn - bruksendring - Nedre Barkvedvegen 19 (pdf, 1,7MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286638_1_A!d-2020277814!z6lN0N?pid=29"
-      },
-      {
-        "tekst": "Kontor og salgslokale (pdf, 11,2MB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1286646_1_A!d-2020277814!2UilZ5?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1",
@@ -279,17 +275,8 @@
     "avsender_mottaker": "",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020009918!5Nwgm4/d-6965376f__8677__47ea__a757__23e14c179149-2020286649!Gw6AUA",
-    "filer": [
-      {
-        "tekst": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579 (pdf, 49KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307875_1_A!d-2020286649!5PBwV0?pid=29"
-      },
-      {
-        "tekst": "ordre_7053_0923_120738 (pdf, 380KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307876_1_A!d-2020286649!c0aevY?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Oversikt oppdragsgivere - privat avlaster",
@@ -1856,13 +1843,8 @@
     "avsender_mottaker": "Mottaker: Terje Ur AS",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020018857!MoEABB/d-6965376f__8677__47ea__a757__23e14c179149-2020286625!5jmEKs",
-    "filer": [
-      {
-        "tekst": "56/12 Godkjenning av ferdigmelding for ny tilknytning til offentlig vann- /avløpsanlegg (pdf, 158KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307818_1_A!d-2020286625!lidGnD?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "44/9 Nabomerknad ang. vannledning - tilbygg - Hortensiaveien 14 og Bekkevegen1",
