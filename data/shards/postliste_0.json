@@ -1663,13 +1663,8 @@
     "avsender_mottaker": "Mottaker: Helge Sel",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2014000389!SmkWSv/d-6965376f__8677__47ea__a757__23e14c179149-2020286617!5Ff30C",
-    "filer": [
-      {
-        "tekst": "43/160 Tilbakemelding på mottatt e-post - naust (pdf, 129KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307797_1_A!d-2020286617!Qg1ged?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "53/86 Ferdigattest - fasadeendring - Jøssangvegen 156A",
@@ -1907,8 +1902,29 @@
     "avsender_mottaker": "Mottaker: Egil Tjensvold",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020005671!CnxLT1/d-6965376f__8677__47ea__a757__23e14c179149-2020286660!VPaRCh",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold (pdf, 101KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307900_1_A!d-2020286660!f77MNa?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - plan 28m2 (pdf, 271KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307912_1_A!d-2020286660!pmlqcS?pid=29"
+      },
+      {
+        "tekst": "49/725 Revidert situasjonskart (pdf, 640KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307913_1_A!d-2020286660!j9PLZO?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - fasader 28m2 (pdf, 475KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307915_1_A!d-2020286660!MZa4Gg?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - snitt 28m2 (pdf, 278KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307916_1_A!d-2020286660!lUvqbh?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Svar på henvendelse - spørsmål til byggesaksavdelingen",
@@ -2335,8 +2351,13 @@
     "avsender_mottaker": "Avsender: Siddis Eiendom As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020019755!Sz1AHs/d-6965376f__8677__47ea__a757__23e14c179149-2020286682!OvU98V",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "58/42 Egenerklæring om konsesjonsfrihet (pdf, 1,5MB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307940_1_A!d-2020286682!G5EvHC?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Avslag - søknad ekstratilskudd år 4",

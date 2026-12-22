@@ -1077378,5 +1077378,53 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-22 13:54:28",
+    "type": "UPDATE",
+    "dokumentID": "2026/31895",
+    "tittel": "58/42 Egenerklæring om konsesjonsfrihet",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-22 13:54:28",
+    "type": "UPDATE",
+    "dokumentID": "2026/31830",
+    "tittel": "43/160 Tilbakemelding på mottatt e-post - naust",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-22 13:54:28",
+    "type": "UPDATE",
+    "dokumentID": "2026/31873",
+    "tittel": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 5
+      }
+    }
   }
 ]
