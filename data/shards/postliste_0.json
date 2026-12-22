@@ -1663,8 +1663,13 @@
     "avsender_mottaker": "Mottaker: Helge Sel",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2014000389!SmkWSv/d-6965376f__8677__47ea__a757__23e14c179149-2020286617!5Ff30C",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "43/160 Tilbakemelding på mottatt e-post - naust (pdf, 129KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307797_1_A!d-2020286617!Qg1ged?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "53/86 Ferdigattest - fasadeendring - Jøssangvegen 156A",
