@@ -1077666,5 +1077666,37 @@
         "ny": 5
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-24 19:32:07",
+    "type": "UPDATE",
+    "dokumentID": "2026/31862",
+    "tittel": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 2
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-24 19:32:07",
+    "type": "UPDATE",
+    "dokumentID": "2026/31888",
+    "tittel": "57/6 Forlengelse av frist - minirenseanlegg - Kvalvågvegen 98 - Roy Jørgensen",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
