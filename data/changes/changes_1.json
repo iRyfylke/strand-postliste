@@ -1077602,5 +1077602,69 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-24 13:43:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31826",
+    "tittel": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-24 13:43:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31862",
+    "tittel": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-24 13:43:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31888",
+    "tittel": "57/6 Forlengelse av frist - minirenseanlegg - Kvalvågvegen 98 - Roy Jørgensen",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-24 13:43:04",
+    "type": "UPDATE",
+    "dokumentID": "2026/31873",
+    "tittel": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 5
+      }
+    }
   }
 ]

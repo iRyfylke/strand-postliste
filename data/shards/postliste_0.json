@@ -58,8 +58,13 @@
     "avsender_mottaker": "Mottaker: Sig Halvorsen As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020017918!QmIzWS/d-6965376f__8677__47ea__a757__23e14c179149-2020286613!G38GVA",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "16/135 Godkjenning av ferdigmelding for midlertidig installasjon - Fiskåvegen 1 (pdf, 157KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307791_1_A!d-2020286613!h5hSuG?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "111/3 Supplerende redegjørelse - reetablering av Hengjane kai - Lysefjorden Utvikling As",
@@ -279,17 +284,8 @@
     "avsender_mottaker": "",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020009918!5Nwgm4/d-6965376f__8677__47ea__a757__23e14c179149-2020286649!Gw6AUA",
-    "filer": [
-      {
-        "tekst": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579 (pdf, 49KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307875_1_A!d-2020286649!5PBwV0?pid=29"
-      },
-      {
-        "tekst": "ordre_7053_0923_120738 (pdf, 380KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307876_1_A!d-2020286649!c0aevY?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Oversikt oppdragsgivere - privat avlaster",
@@ -1902,8 +1898,29 @@
     "avsender_mottaker": "Mottaker: Egil Tjensvold",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020005671!CnxLT1/d-6965376f__8677__47ea__a757__23e14c179149-2020286660!VPaRCh",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "49/739 Ferdigattest - naust - Tibergstrand - Egil Tjensvold (pdf, 101KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307900_1_A!d-2020286660!f77MNa?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - plan 28m2 (pdf, 271KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307912_1_A!d-2020286660!pmlqcS?pid=29"
+      },
+      {
+        "tekst": "49/725 Revidert situasjonskart (pdf, 640KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307913_1_A!d-2020286660!j9PLZO?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - fasader 28m2 (pdf, 475KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307915_1_A!d-2020286660!MZa4Gg?pid=29"
+      },
+      {
+        "tekst": "E Tegninger - snitt 28m2 (pdf, 278KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307916_1_A!d-2020286660!lUvqbh?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Svar på henvendelse - spørsmål til byggesaksavdelingen",
@@ -2148,13 +2165,8 @@
     "avsender_mottaker": "Mottaker: Sandnes Maskin As",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020006041!irSmrx/d-6965376f__8677__47ea__a757__23e14c179149-2020286675!mEpIZk",
-    "filer": [
-      {
-        "tekst": "57/6 Forlengelse av frist - minirenseanlegg - Kvalvågvegen 98 - Roy Jørgensen (pdf, 75KB)",
-        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307925_1_A!d-2020286675!l4GVfg?pid=29"
-      }
-    ],
-    "status": "Publisert"
+    "filer": [],
+    "status": "Må bes om innsyn"
   },
   {
     "tittel": "Utslipp fra pukkverk og sandtak i Dalen",
