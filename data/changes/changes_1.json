@@ -1077762,5 +1077762,21 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-27 13:03:52",
+    "type": "UPDATE",
+    "dokumentID": "2026/31863",
+    "tittel": "49/724 Tilbakemelding om mangler - terrenginngrep - Grøtnes",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 1,
+        "ny": 0
+      }
+    }
   }
 ]
