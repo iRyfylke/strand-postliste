@@ -1077826,5 +1077826,53 @@
         "ny": 1
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-28 16:07:12",
+    "type": "UPDATE",
+    "dokumentID": "2026/11868",
+    "tittel": "7/32 Fakturagrunnlag - Gapahauk - Fiskåvegen 989",
+    "endringer": {
+      "status": {
+        "gammel": "Publisert",
+        "ny": "Må bes om innsyn"
+      },
+      "filer_count": {
+        "gammel": 2,
+        "ny": 0
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-28 16:07:12",
+    "type": "UPDATE",
+    "dokumentID": "2026/31871",
+    "tittel": "16/457 Angående sak SAK-758660-G2W2J0 CRM:000001440001292",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-28 16:07:12",
+    "type": "UPDATE",
+    "dokumentID": "2026/31880",
+    "tittel": "53/476 Uttalelse fra fylkeskommunen - enebolig - Svarthølsvegen 12C - Jens Kristian Rein",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
