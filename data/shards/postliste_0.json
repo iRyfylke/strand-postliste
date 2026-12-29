@@ -1828,8 +1828,17 @@
     "avsender_mottaker": "",
     "side": 1,
     "detalj_link": "https://www.strand.kommune.no/tjenester/politikk-innsyn-og-medvirkning/postliste-dokumenter-og-vedtak/post-og-saksliste-til-og-med-24-9-2026/#/details/a-6965376f__8677__47ea__a757__23e14c179149-2020019890!yhJ31E/d-6965376f__8677__47ea__a757__23e14c179149-2020266655!bdWDd4",
-    "filer": [],
-    "status": "Må bes om innsyn"
+    "filer": [
+      {
+        "tekst": "7/32 Fakturagrunnlag - Gapahauk - Fiskåvegen 989 (pdf, 48KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1259655_1_A!d-2020266655!OnFAMF?pid=29"
+      },
+      {
+        "tekst": "7_32 kopi av fakturaordre gapahuk (pdf, 380KB)",
+        "url": "https://www.strand.kommune.no/api/presentation/v2/nye-innsyn/filer/v-6965376f__8677__47ea__a757__23e14c179149-1307893_1_A!d-2020266655!Z7ADzz?pid=29"
+      }
+    ],
+    "status": "Publisert"
   },
   {
     "tittel": "Vedtak om serveringsbevilling",
