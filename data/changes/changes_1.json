@@ -1077922,5 +1077922,37 @@
         "ny": 0
       }
     }
+  },
+  {
+    "tidspunkt": "2026-12-29 20:43:52",
+    "type": "UPDATE",
+    "dokumentID": "2026/31862",
+    "tittel": "29/11 Fakturagrunnlag - etablering av plattinger/telt - Tjøstheimsvegen 579",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 2
+      }
+    }
+  },
+  {
+    "tidspunkt": "2026-12-29 20:43:52",
+    "type": "UPDATE",
+    "dokumentID": "2026/29558",
+    "tittel": "Dokumentsjekk - ikke behov for mangelbrev",
+    "endringer": {
+      "status": {
+        "gammel": "Må bes om innsyn",
+        "ny": "Publisert"
+      },
+      "filer_count": {
+        "gammel": 0,
+        "ny": 1
+      }
+    }
   }
 ]
